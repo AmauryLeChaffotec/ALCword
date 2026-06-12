@@ -3,6 +3,22 @@ Traitement de texte Windows (WPF / .NET 9) qui enregistre ses documents au forma
 (texte mis en forme + images, basé sur le format XamlPackage — un fichier `.alc` est en réalité
 une archive ZIP contenant le document et ses images).
 
+## Captures d'écran
+
+### Accueil — mise en forme du texte
+![Onglet Accueil d'ALCword avec un document mis en forme](screenshots/01-accueil.png)
+
+### Insertion — tableaux, images, symboles
+![Onglet Insertion d'ALCword](screenshots/02-insertion.png)
+
+### Création — filigrane
+![Onglet Création d'ALCword avec un filigrane CONFIDENTIEL](screenshots/03-creation-filigrane.png)
+
+### Pagination automatique
+Quand le texte atteint le bas d'une feuille, une nouvelle page apparaît automatiquement,
+séparée par un trait gris.
+
+![Passage automatique à une deuxième page dans ALCword](screenshots/04-pagination.png)
 
 ## Lancer l'application
 
