@@ -1,0 +1,11 @@
+# Fichiers générés par la compilation .NET
+bin/
+obj/
+
+# Dossiers d'environnement de développement
+.vs/
+*.user
+
+# Divers
+*.log
+Thumbs.db
